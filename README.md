@@ -2,6 +2,8 @@
 
 Created by **Krish Jariwala**
 
+🚀 [Live Demo](https://portfolio-opt-krish.streamlit.app/)
+
 An interactive web application built with Python and Streamlit to optimize investment portfolios using Modern Portfolio Theory (Markowitz Model). The tool currently supports both the **Indian Market (NIFTY 50)** and the **US Market (S&P 500)**.
 
 ## Features
